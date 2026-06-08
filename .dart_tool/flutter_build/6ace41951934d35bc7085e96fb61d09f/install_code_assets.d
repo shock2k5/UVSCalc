@@ -1,0 +1,1 @@
+ C:\\Development\\code_name_maverick\\.dart_tool\\flutter_build\\6ace41951934d35bc7085e96fb61d09f\\native_assets.json: 
