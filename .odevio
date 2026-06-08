@@ -1,0 +1,9 @@
+app-key=P1J1
+build-type=development
+flutter=3.19.5
+app-version=1.0.0
+build-number=1
+mode=release
+target=lib/main.dart
+flavor=Free
+tunnel-host=localhost
